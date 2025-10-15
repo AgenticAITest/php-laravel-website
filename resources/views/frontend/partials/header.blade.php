@@ -19,11 +19,11 @@
 
             <div class="hidden md:flex items-center space-x-4">
                 @auth
-                    <a href="{{ route('admin.dashboard') }}" class="btn-primary">
+                    <a href="/admin" class="btn-primary">
                         Admin Dashboard
                     </a>
                 @else
-                    <a href="{{ route('login') }}" class="text-gray-700 hover:text-blue-600 font-medium transition">Login</a>
+                    <a href="/login" class="text-gray-700 hover:text-blue-600 font-medium transition">Login</a>
                 @endauth
             </div>
 
@@ -42,9 +42,9 @@
                 <a href="#funds" class="text-gray-700 hover:text-blue-600 font-medium transition">Unit Performance</a>
                 <a href="#contact" class="text-gray-700 hover:text-blue-600 font-medium transition">Contact</a>
                 @auth
-                    <a href="{{ route('admin.dashboard') }}" class="btn-primary inline-block text-center">Admin Dashboard</a>
+                    <a href="/admin" class="btn-primary inline-block text-center">Admin Dashboard</a>
                 @else
-                    <a href="{{ route('login') }}" class="text-gray-700 hover:text-blue-600 font-medium transition">Login</a>
+                    <a href="/login" class="text-gray-700 hover:text-blue-600 font-medium transition">Login</a>
                 @endauth
             </div>
         </div>
