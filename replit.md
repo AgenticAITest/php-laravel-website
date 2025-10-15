@@ -16,6 +16,7 @@ This is a Laravel 12 web application that replicates the PFI Mega Life insurance
 - Implemented image upload system with proper validation
 - Seeded database with sample content matching original website
 - Configured Laravel server to run on port 5000
+- **Fixed CSS loading issue**: Updated frontend and admin layouts to use relative asset paths instead of @vite directive to work correctly in Replit's webview environment
 
 # User Preferences
 
